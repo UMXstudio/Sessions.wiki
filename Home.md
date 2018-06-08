@@ -1,1 +1,7 @@
-Welcome to the Sessions wiki!
+<div dir ="rtl" text-align: center>
+
+# حياكم الله في جلسات يوكس ستوديو
+في أدناه ملخص لكل لقاء شهري من جلسات يومكس ستوديو
+## اللقاء الأول
+
+</div>
